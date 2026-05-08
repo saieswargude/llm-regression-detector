@@ -1,0 +1,57 @@
+name: LLM Regression Eval
+
+on:
+  push:
+    paths:
+      - "prompts/**"
+      - "evals/golden_dataset.json"
+  pull_request:
+    paths:
+      - "prompts/**"
+      - "evals/golden_dataset.json"
+  workflow_dispatch:
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore eval history
+        uses: actions/cache@v4
+        with:
+          path: results/history.json
+          key: eval-history-${{ github.ref }}
+          restore-keys: |
+            eval-history-refs/heads/main
+
+      - name: Build eval container
+        run: docker build -t llm-eval .
+
+      - name: Run evals
+        id: run_eval
+        run: |
+          docker run \
+            -e OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }} \
+            -e SLACK_WEBHOOK_URL=${{ secrets.SLACK_WEBHOOK_URL }} \
+            -e EVAL_MODEL=gpt-4o-mini \
+            -e JUDGE_MODEL=gpt-4o-mini \
+            -v ${{ github.workspace }}/results:/app/results \
+            llm-eval
+
+      - name: Send Slack notification
+        if: always()
+        run: |
+          docker run \
+            -e OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }} \
+            -e SLACK_WEBHOOK_URL=${{ secrets.SLACK_WEBHOOK_URL }} \
+            -v ${{ github.workspace }}/results:/app/results \
+            llm-eval python notify.py
+
+      - name: Upload results artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results-${{ github.run_id }}
+          path: results/history.json

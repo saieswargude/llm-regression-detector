@@ -1,0 +1,202 @@
+[
+  {
+    "id": "sum_001",
+    "category": "news",
+    "input": "The Federal Reserve raised interest rates by 0.25 percentage points on Wednesday, bringing the federal funds rate to a 22-year high. Fed Chair Jerome Powell said the central bank remains committed to bringing inflation down to its 2% target, though he acknowledged that the path forward remains uncertain. The decision was unanimous among voting members of the Federal Open Market Committee. Markets had largely anticipated the move, with futures traders pricing in a 90% probability of the hike ahead of the announcement.",
+    "expected_summary": "The Federal Reserve raised interest rates by 0.25 points to a 22-year high, with Chair Powell reaffirming the 2% inflation target. The unanimous decision was widely expected by markets.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["interest rate hike", "0.25 percentage points", "22-year high", "2% inflation target", "unanimous decision"]
+  },
+  {
+    "id": "sum_002",
+    "category": "technology",
+    "input": "Apple announced its latest iPhone lineup at its annual September event, introducing three new models: the iPhone 16, iPhone 16 Plus, and iPhone 16 Pro. The new devices feature Apple's A18 chip, which the company claims delivers 30% faster performance than its predecessor. The Pro models include a new titanium design, improved camera system with 5x optical zoom, and a larger display. Prices start at $799 for the base model, with the Pro Max reaching $1,199. Pre-orders begin Friday, with shipping starting the following week.",
+    "expected_summary": "Apple unveiled the iPhone 16 lineup with A18 chip offering 30% faster performance. Three models range from $799 to $1,199, with Pro models featuring titanium design and 5x zoom. Pre-orders start Friday.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["iPhone 16", "A18 chip", "30% faster", "$799 starting price", "5x optical zoom"]
+  },
+  {
+    "id": "sum_003",
+    "category": "science",
+    "input": "Scientists at CERN have detected what they believe to be evidence of a new subatomic particle that does not fit within the Standard Model of particle physics. The particle, tentatively named X17, was observed in data collected over three years of experiments at the Large Hadron Collider. If confirmed, the discovery could point toward a fifth fundamental force of nature, beyond gravity, electromagnetism, and the two nuclear forces. Independent verification from other research institutions is expected to take at least two years.",
+    "expected_summary": "CERN scientists may have detected a new particle called X17 that falls outside the Standard Model, potentially indicating a fifth fundamental force. Independent verification is expected within two years.",
+    "expected_length_range": [30, 55],
+    "key_facts": ["CERN", "X17 particle", "Standard Model", "fifth fundamental force", "two years to verify"]
+  },
+  {
+    "id": "sum_004",
+    "category": "health",
+    "input": "A new study published in the New England Journal of Medicine found that a daily aspirin regimen no longer appears to provide significant cardiovascular benefits for healthy older adults, and may in fact increase the risk of internal bleeding. The research followed 19,000 participants over five years and found no reduction in heart attacks or strokes among those taking aspirin compared to those taking a placebo. Doctors have already begun revising guidelines, advising against routine aspirin use for primary prevention in adults over 60.",
+    "expected_summary": "A major study found daily aspirin provides no significant cardiovascular benefit for healthy older adults and raises bleeding risk. Following the five-year study of 19,000 participants, guidelines now discourage routine aspirin use for those over 60.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["aspirin", "no cardiovascular benefit", "internal bleeding risk", "19,000 participants", "adults over 60"]
+  },
+  {
+    "id": "sum_005",
+    "category": "business",
+    "input": "Tesla reported third-quarter earnings that beat Wall Street expectations, with revenue of $23.4 billion and net income of $1.85 billion. The company delivered 435,000 vehicles during the quarter, a 27% increase year-over-year. CEO Elon Musk highlighted progress on the Cybertruck launch and the company's Full Self-Driving software, which now has over 500,000 paid subscribers. However, Tesla's operating margin fell to 7.6%, down from 17.2% a year ago, as the company continues to cut prices to stimulate demand.",
+    "expected_summary": "Tesla beat Q3 expectations with $23.4B revenue and 435,000 deliveries, up 27% year-over-year. Despite the strong results, operating margin dropped sharply to 7.6% amid ongoing price cuts.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["$23.4 billion revenue", "435,000 deliveries", "27% increase", "7.6% operating margin", "price cuts"]
+  },
+  {
+    "id": "sum_006",
+    "category": "politics",
+    "input": "The United Nations Security Council passed a resolution calling for an immediate humanitarian ceasefire in Gaza, with 14 members voting in favor and the United States abstaining for the first time rather than vetoing the measure. The resolution demands safe and unhindered access for humanitarian aid and the immediate release of all hostages. Israel criticized the resolution, saying it would embolden Hamas, while Palestinian officials called it a necessary but insufficient step. The ceasefire resolution is not legally binding but carries significant diplomatic weight.",
+    "expected_summary": "The UN Security Council passed a humanitarian ceasefire resolution for Gaza with the US abstaining rather than vetoing. The non-binding resolution calls for aid access and hostage releases, drawing criticism from Israel and cautious support from Palestinian officials.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["UN Security Council", "ceasefire resolution", "US abstained", "humanitarian aid", "hostage release"]
+  },
+  {
+    "id": "sum_007",
+    "category": "environment",
+    "input": "Global average temperatures in 2023 were 1.45 degrees Celsius above pre-industrial levels, making it the hottest year on record by a wide margin, according to data from the European Union's Copernicus Climate Change Service. Every month from June through December set a new monthly heat record. Scientists attributed the record temperatures to a combination of ongoing greenhouse gas emissions and a strong El Nino weather pattern. The findings have intensified calls from climate advocates for more aggressive emissions reductions ahead of COP29.",
+    "expected_summary": "2023 was the hottest year on record at 1.45°C above pre-industrial levels, with monthly records set from June through December. Scientists cite greenhouse gas emissions and El Niño, intensifying pressure ahead of COP29.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["1.45 degrees Celsius", "hottest year on record", "El Nino", "greenhouse gas emissions", "COP29"]
+  },
+  {
+    "id": "sum_008",
+    "category": "technology",
+    "input": "OpenAI released GPT-5, its most capable language model to date, claiming significant improvements in reasoning, coding, and factual accuracy over its predecessor. The model scored in the 90th percentile on the bar exam and demonstrated near-human performance on several standardized reasoning benchmarks. Unlike GPT-4, the new model supports real-time voice conversations and can analyze video input. Enterprise pricing starts at $60 per million output tokens. OpenAI also announced safety improvements, including better resistance to jailbreaking and reduced hallucination rates.",
+    "expected_summary": "OpenAI launched GPT-5 with major gains in reasoning, coding, and accuracy, scoring in the 90th percentile on the bar exam. New features include real-time voice and video input, with enterprise pricing at $60 per million tokens.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["GPT-5", "90th percentile bar exam", "real-time voice", "video input", "$60 per million tokens"]
+  },
+  {
+    "id": "sum_009",
+    "category": "sports",
+    "input": "The Kansas City Chiefs defeated the San Francisco 49ers 25-22 in overtime in Super Bowl LVIII, marking Patrick Mahomes' fourth Super Bowl title. The game was played in Las Vegas for the first time in Super Bowl history. Mahomes threw for 333 yards and two touchdowns, earning him his third Super Bowl MVP award. Travis Kelce caught 9 passes for 93 yards and the go-ahead touchdown in overtime. The 49ers had led 19-16 heading into the fourth quarter before the Chiefs mounted a comeback.",
+    "expected_summary": "The Kansas City Chiefs won Super Bowl LVIII 25-22 in overtime, giving Patrick Mahomes his fourth title and third MVP award. Played for the first time in Las Vegas, the Chiefs overcame a fourth-quarter deficit against the 49ers.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["Kansas City Chiefs", "25-22", "overtime", "Mahomes fourth title", "Las Vegas"]
+  },
+  {
+    "id": "sum_010",
+    "category": "health",
+    "input": "Researchers at Johns Hopkins University have developed a blood test that can detect over 50 types of cancer with a single draw, achieving an accuracy rate of 99.3% in a clinical trial involving 10,000 patients. The test, called CancerSEEK, analyzes circulating tumor DNA and protein biomarkers. Early detection rates were particularly high for pancreatic and ovarian cancers, which are notoriously difficult to catch in early stages. The FDA has fast-tracked the test's approval process, with commercial availability expected within 18 months.",
+    "expected_summary": "Johns Hopkins developed a blood test detecting 50+ cancer types with 99.3% accuracy in a 10,000-patient trial. The CancerSEEK test shows strong results for hard-to-detect cancers and is on an FDA fast track for approval.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["CancerSEEK", "50 cancer types", "99.3% accuracy", "10,000 patients", "FDA fast-track"]
+  },
+  {
+    "id": "sum_011",
+    "category": "business",
+    "input": "Amazon announced it will invest $100 billion in AI infrastructure over the next five years, the largest single capital commitment in the company's history. The investment will fund new data centers, custom AI chips, and expanded cloud computing capacity through AWS. CEO Andy Jassy described AI as the 'biggest technology transformation since the internet.' The announcement comes as Amazon competes with Microsoft and Google for dominance in enterprise AI services. AWS currently holds approximately 31% of the global cloud market.",
+    "expected_summary": "Amazon committed $100 billion to AI infrastructure over five years, its largest-ever capital investment, covering data centers and custom chips via AWS. CEO Andy Jassy called AI the biggest tech shift since the internet as competition with Microsoft and Google intensifies.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["$100 billion", "AI infrastructure", "five years", "AWS", "31% cloud market share"]
+  },
+  {
+    "id": "sum_012",
+    "category": "science",
+    "input": "NASA's Artemis III mission successfully landed two astronauts on the lunar south pole, marking the first human presence on the Moon since Apollo 17 in 1972. Commander Sarah Mitchell and pilot Marcus Thompson spent 72 hours on the surface, collecting 48 kilograms of rock samples and deploying four scientific instruments. The landing site near the Shackleton Crater was chosen for its proximity to permanently shadowed regions where water ice has been confirmed. The mission was supported by SpaceX's Starship lunar lander.",
+    "expected_summary": "NASA's Artemis III landed astronauts at the lunar south pole for the first time since 1972, with Commander Mitchell and pilot Thompson spending 72 hours collecting samples near ice-rich Shackleton Crater. SpaceX's Starship served as the lunar lander.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["Artemis III", "lunar south pole", "first since 1972", "72 hours", "Shackleton Crater"]
+  },
+  {
+    "id": "sum_013",
+    "category": "politics",
+    "input": "The European Union formally adopted the AI Act, the world's first comprehensive legal framework for artificial intelligence, after receiving final approval from the European Parliament. The legislation classifies AI systems by risk level, with high-risk applications in healthcare, education, and law enforcement subject to strict transparency and safety requirements. General-purpose AI models with more than 10^25 FLOPs of training compute face additional obligations. Companies that violate the rules face fines of up to 7% of global annual revenue. The act will be phased in over 24 months.",
+    "expected_summary": "The EU passed the AI Act, the world's first comprehensive AI law, classifying systems by risk and imposing strict rules on high-risk applications. Violations carry fines up to 7% of global revenue, with full enforcement phased in over 24 months.",
+    "expected_length_range": [35, 60],
+    "key_facts": ["EU AI Act", "first comprehensive AI law", "risk classification", "7% revenue fines", "24-month phase-in"]
+  },
+  {
+    "id": "sum_014",
+    "category": "environment",
+    "input": "A coalition of 45 countries signed the Global Ocean Treaty at the United Nations, establishing a framework for protecting 30% of the world's oceans by 2030. The agreement, formally known as the High Seas Treaty, creates a mechanism for designating marine protected areas in international waters for the first time. Signatories agreed to share marine genetic resources and conduct environmental impact assessments before exploiting deep-sea resources. Conservation groups called it the most significant ocean protection agreement in history.",
+    "expected_summary": "45 countries signed the Global Ocean Treaty aiming to protect 30% of oceans by 2030, the most significant ocean agreement ever. The High Seas Treaty enables marine protected areas in international waters and governs deep-sea resource use.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["45 countries", "30% of oceans by 2030", "High Seas Treaty", "marine protected areas", "deep-sea resources"]
+  },
+  {
+    "id": "sum_015",
+    "category": "technology",
+    "input": "Google DeepMind unveiled AlphaFold 3, capable of predicting the structure of virtually all molecules of life, expanding far beyond its predecessor's focus on proteins to include DNA, RNA, and small molecules. The model achieved an accuracy improvement of 50% over AlphaFold 2 on standard benchmarks. Researchers say the tool could dramatically accelerate drug discovery by predicting how potential therapeutic molecules interact with biological targets. DeepMind is making the model available to academic researchers at no cost through a new web interface.",
+    "expected_summary": "DeepMind's AlphaFold 3 predicts structures of all major biological molecules with 50% better accuracy than its predecessor. The tool, free for academic use, could significantly accelerate drug discovery by modeling drug-target interactions.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["AlphaFold 3", "DNA RNA small molecules", "50% accuracy improvement", "drug discovery", "free for academics"]
+  },
+  {
+    "id": "sum_016",
+    "category": "news",
+    "input": "A magnitude 7.8 earthquake struck southeastern Turkey and northern Syria early Monday morning, killing more than 50,000 people and injuring over 100,000 in one of the deadliest natural disasters in the region's history. The quake, centered near the city of Gaziantep, was followed by hundreds of aftershocks including a 7.5 magnitude tremor nine hours later. Entire neighborhoods were reduced to rubble, with rescue teams from over 70 countries participating in search operations. Turkish President Erdogan declared a three-month state of emergency in the affected provinces.",
+    "expected_summary": "A 7.8 magnitude earthquake killed over 50,000 in Turkey and Syria in one of the region's deadliest disasters. Centered near Gaziantep, the quake and its aftershocks destroyed entire neighborhoods, prompting rescue teams from 70 countries and a state of emergency.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["7.8 magnitude", "50,000 killed", "Gaziantep", "70 countries", "state of emergency"]
+  },
+  {
+    "id": "sum_017",
+    "category": "business",
+    "input": "Nvidia's market capitalization crossed $3 trillion for the first time, briefly making it the most valuable publicly traded company in the world, surpassing both Apple and Microsoft. The milestone was driven by insatiable demand for Nvidia's H100 and upcoming H200 AI chips, which power most large language model training workloads. Revenue for the most recent quarter came in at $26 billion, up 262% year-over-year. CEO Jensen Huang called demand for AI accelerators 'surreal,' noting that lead times for top-tier chips remain over a year.",
+    "expected_summary": "Nvidia briefly became the world's most valuable company as its market cap crossed $3 trillion on booming AI chip demand. Quarterly revenue hit $26 billion, up 262% year-over-year, with chip lead times still exceeding one year.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["$3 trillion market cap", "most valuable company", "$26 billion revenue", "262% growth", "one-year lead times"]
+  },
+  {
+    "id": "sum_018",
+    "category": "health",
+    "input": "The World Health Organization declared mpox a global health emergency for the second time in three years, citing a rapidly spreading new strain, clade Ib, which has killed hundreds of people in the Democratic Republic of Congo and spread to neighboring countries. Unlike the 2022 outbreak, which primarily spread through sexual contact, the new strain is transmitting more broadly through household and community contact. WHO called for accelerated vaccine distribution to affected regions, where supply remains critically low.",
+    "expected_summary": "WHO declared mpox a global health emergency again, driven by a new strain (clade Ib) spreading beyond sexual contact in the DRC and neighboring countries. Accelerated vaccine distribution is urgently needed as supply remains critically short.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["WHO global health emergency", "clade Ib", "Democratic Republic of Congo", "community transmission", "vaccine shortage"]
+  },
+  {
+    "id": "sum_019",
+    "category": "sports",
+    "input": "Lionel Messi won his ninth Ballon d'Or award, extending his own record as the most decorated player in the history of the trophy. The Argentine captain received the award following his role in leading Inter Miami to the MLS Cup and Argentina's Copa America title. Messi scored 35 goals and provided 18 assists across all competitions during the eligibility period. Real Madrid's Vinicius Jr. finished second, while Erling Haaland came in third despite scoring 54 goals for Manchester City.",
+    "expected_summary": "Lionel Messi won a record ninth Ballon d'Or after leading Inter Miami and Argentina to titles, contributing 35 goals and 18 assists. Vinicius Jr. finished second and Haaland third despite scoring 54 goals.",
+    "expected_length_range": [30, 55],
+    "key_facts": ["ninth Ballon d'Or", "record", "Inter Miami", "Copa America", "35 goals 18 assists"]
+  },
+  {
+    "id": "sum_020",
+    "category": "science",
+    "input": "A team of researchers from MIT and Harvard has created the world's first self-replicating living robots, called xenobots, using stem cells from African clawed frogs. Unlike previous xenobots, the latest generation can gather loose cells in their environment and compress them into new functioning xenobots, a form of reproduction not seen in any known animal or plant. The researchers believe the technology could eventually be used to deliver drugs inside the human body or clean up microplastics in the ocean. Ethical concerns about self-replicating biological entities have been raised by bioethicists.",
+    "expected_summary": "MIT and Harvard scientists created self-replicating living robots from frog stem cells that gather and compress loose cells into new functioning xenobots. Potential applications include targeted drug delivery and ocean microplastic cleanup, though bioethicists have raised concerns.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["xenobots", "self-replicating", "frog stem cells", "drug delivery", "microplastics"]
+  },
+  {
+    "id": "sum_021",
+    "category": "technology",
+    "input": "Meta released Llama 4, an open-weight large language model that outperforms GPT-4o and Claude 3.5 Sonnet on most standard benchmarks, including MMLU, HumanEval, and MATH. The model is available in three sizes: 8B, 70B, and 405B parameters. Meta's decision to release the weights openly was praised by open-source AI advocates but criticized by some safety researchers who argued the move enables misuse. The 405B model requires approximately eight A100 GPUs to run inference, making it accessible to well-resourced organizations but not individual researchers.",
+    "expected_summary": "Meta released Llama 4 in three sizes, with the largest outperforming GPT-4o and Claude 3.5 Sonnet on major benchmarks. While open-source advocates praised the release, safety researchers warned about misuse potential, and the largest model requires significant compute.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["Llama 4", "open-weight", "outperforms GPT-4o", "three sizes", "eight A100 GPUs"]
+  },
+  {
+    "id": "sum_022",
+    "category": "politics",
+    "input": "The United States Senate confirmed the first Native American Secretary of the Interior, Deb Haaland, in a historic 51-40 vote. Haaland, a member of the Laguna Pueblo tribe, previously served as a congresswoman from New Mexico. The Interior Department oversees approximately 500 million acres of public land, manages relationships with 574 federally recognized tribes, and administers natural resource extraction on federal lands. Haaland has pledged to prioritize climate resilience, tribal sovereignty, and conservation in her tenure.",
+    "expected_summary": "The Senate confirmed Deb Haaland as Interior Secretary in a 51-40 vote, making her the first Native American to hold a Cabinet position. The Laguna Pueblo member pledged to prioritize tribal sovereignty, conservation, and climate resilience.",
+    "expected_length_range": [30, 55],
+    "key_facts": ["Deb Haaland", "first Native American", "Interior Secretary", "51-40 vote", "Laguna Pueblo"]
+  },
+  {
+    "id": "sum_023",
+    "category": "environment",
+    "input": "The Amazon rainforest experienced its worst drought on record in 2024, with river levels in the Brazilian Amazon reaching historic lows and hundreds of communities losing access to fresh water. Scientists linked the drought to a combination of deforestation, which has now affected 20% of the original Amazon forest, and the El Nino weather pattern. More than 100 river dolphins were found dead in Lake Tefé in a single week, with water temperatures reaching 40 degrees Celsius. Brazil declared a federal emergency in the most severely affected states.",
+    "expected_summary": "The Amazon suffered its worst drought on record in 2024, driven by deforestation affecting 20% of the forest and El Niño. Water shortages, dolphin die-offs, and extreme river temperatures prompted Brazil to declare a federal emergency.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["worst drought on record", "20% deforestation", "river dolphins dead", "40 degrees Celsius", "federal emergency"]
+  },
+  {
+    "id": "sum_024",
+    "category": "news",
+    "input": "Boeing's Starliner spacecraft successfully docked with the International Space Station after a series of delays stretching back years, carrying NASA astronauts Butch Wilmore and Suni Williams for a planned eight-day mission. However, mission controllers discovered five helium leaks and thruster malfunctions during the approach, prompting NASA to extend the stay while engineers assessed the spacecraft's safety for the return journey. The mission is considered a critical test for Boeing's commercial crew program, which has faced billions in cost overruns and repeated technical setbacks.",
+    "expected_summary": "Boeing's Starliner docked at the ISS with NASA astronauts Wilmore and Williams, but helium leaks and thruster issues extended their stay beyond the planned eight days. The troubled mission is a make-or-break test for Boeing's commercial crew program.",
+    "expected_length_range": [30, 60],
+    "key_facts": ["Boeing Starliner", "ISS docking", "helium leaks", "thruster malfunctions", "commercial crew program"]
+  },
+  {
+    "id": "sum_025",
+    "category": "business",
+    "input": "Stripe processed over $1 trillion in total payment volume in 2024, making it the first private fintech company to reach that milestone. The company's annualized revenue run rate crossed $5 billion, up 25% from the previous year. Stripe's valuation was internally marked at $65 billion, down from a 2021 peak of $95 billion but recovering from a low of $50 billion following broader fintech sector declines. CEO Patrick Collison announced plans to expand into B2B payments and financial infrastructure for AI companies, describing it as the company's largest opportunity.",
+    "expected_summary": "Stripe processed over $1 trillion in payments in 2024, becoming the first private fintech to hit that milestone, with revenue up 25% to a $5B run rate. CEO Collison is targeting B2B payments and AI financial infrastructure for the next growth phase.",
+    "expected_length_range": [35, 65],
+    "key_facts": ["$1 trillion payment volume", "first private fintech", "$5 billion revenue", "$65 billion valuation", "B2B payments"]
+  }
+]
