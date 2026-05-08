@@ -44,7 +44,7 @@ jobs:
           cd evals && python runner.py
 
       - name: Send Slack notification
-        if: always()
+        if: success()
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: python notify.py
