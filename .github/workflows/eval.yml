@@ -18,6 +18,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
       - name: Restore eval history
         uses: actions/cache@v4
         with:
@@ -26,30 +34,22 @@ jobs:
           restore-keys: |
             eval-history-refs/heads/main
 
-      - name: Build eval container
-        run: docker build -t llm-eval .
-
       - name: Run evals
-        id: run_eval
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EVAL_MODEL: gpt-4o-mini
+          JUDGE_MODEL: gpt-4o-mini
         run: |
-          docker run \
-            -e OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }} \
-            -e SLACK_WEBHOOK_URL=${{ secrets.SLACK_WEBHOOK_URL }} \
-            -e EVAL_MODEL=gpt-4o-mini \
-            -e JUDGE_MODEL=gpt-4o-mini \
-            -v ${{ github.workspace }}/results:/app/results \
-            llm-eval
+          mkdir -p results
+          cd evals && python runner.py
 
       - name: Send Slack notification
         if: always()
-        run: |
-          docker run \
-            -e OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }} \
-            -e SLACK_WEBHOOK_URL=${{ secrets.SLACK_WEBHOOK_URL }} \
-            -v ${{ github.workspace }}/results:/app/results \
-            llm-eval python notify.py
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python notify.py
 
-      - name: Upload results artifact
+      - name: Upload results
         if: always()
         uses: actions/upload-artifact@v4
         with:
